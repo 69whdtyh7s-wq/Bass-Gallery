@@ -105,6 +105,7 @@ v("div",{style:{display:"flex",gap:6,flexWrap:"wrap",alignItems:"center"},childr
         .font-display { font-family: Georgia, "Times New Roman", serif; }
         .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
         body, button, input, select, textarea, .font-display, .font-mono, [style*="ui-monospace"], [style*="ui-serif"], [style*="Inter"] { font-family: ui-rounded, "SF Pro Rounded", Nunito, system-ui, -apple-system, sans-serif !important; }
+        @media (max-width: 767px) { .nx-photo, .nx-data, .nx-grip { --nx-ph: 68% !important; } .nx-photo > div:first-child { padding: 6px !important; } }
         .nx-photo { height: var(--nx-ph) !important; }
         .nx-data { height: calc(100% - var(--nx-ph)) !important; }
         @media (min-width: 768px) {
